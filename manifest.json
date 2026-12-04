@@ -194,13 +194,8 @@
       "title": "The plates are part of the cooking | Journal | CAF\u00c9"
     }
   ],
-  "assets_fetched": 351,
-  "failures": [
-    {
-      "url": "/frames/coffee_frame_103.webp",
-      "error": "APIRequestContext.get: Timeout 30000ms exceeded."
-    }
-  ],
+  "assets_fetched": 0,
+  "failures": [],
   "skipped": [],
   "external_hosts": [
     "ad.doubleclick.net",
