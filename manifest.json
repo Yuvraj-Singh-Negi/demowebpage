@@ -1,296 +1,201 @@
 {
-  "source": "https://www.kuracafe.in",
+  "source": "/",
   "pages": [
     {
-      "url": "https://www.kuracafe.in/",
-      "final_url": "https://www.kuracafe.in/",
+      "url": "/",
+      "final_url": "/",
       "status": 200,
-      "title": "Kura Indiranagar"
+      "title": "CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/menu",
-      "final_url": "https://www.kuracafe.in/menu",
+      "url": "/menu",
+      "final_url": "/menu",
       "status": 200,
-      "title": "Menu | Kura Indiranagar"
+      "title": "Menu | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog",
-      "final_url": "https://www.kuracafe.in/blog",
+      "url": "/blog",
+      "final_url": "/blog",
       "status": 200,
-      "title": "Journal | Kura Indiranagar"
+      "title": "Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/location",
-      "final_url": "https://www.kuracafe.in/location",
+      "url": "/location",
+      "final_url": "/location",
       "status": 200,
-      "title": "Visit Kura | Indiranagar, Bengaluru"
+      "title": "Visit | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/contact",
-      "final_url": "https://www.kuracafe.in/contact",
+      "url": "/contact",
+      "final_url": "/contact",
       "status": 200,
-      "title": "Contact Kura"
+      "title": "Contact | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/press",
-      "final_url": "https://www.kuracafe.in/press",
+      "url": "/press",
+      "final_url": "/press",
       "status": 200,
-      "title": "Kura in the Press | Coverage & Reviews, Indiranagar"
+      "title": "Press | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/gallery",
-      "final_url": "https://www.kuracafe.in/gallery",
+      "url": "/gallery",
+      "final_url": "/gallery",
       "status": 200,
-      "title": "Kura Photos | Coffee, Food & Caf\u00e9 in Indiranagar"
+      "title": "Photos | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/privacy",
-      "final_url": "https://www.kuracafe.in/privacy",
+      "url": "/privacy",
+      "final_url": "/privacy",
       "status": 200,
-      "title": "Privacy Policy | Kura"
+      "title": "Privacy Policy | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/terms",
-      "final_url": "https://www.kuracafe.in/terms",
+      "url": "/terms",
+      "final_url": "/terms",
       "status": 200,
-      "title": "Terms of Use | Kura"
+      "title": "Terms of Use | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/concierge-india-kura",
-      "final_url": "https://www.kuracafe.in/blog/concierge-india-kura",
+      "url": "/blog/what-to-order-first-visit",
+      "final_url": "/blog/what-to-order-first-visit",
       "status": 200,
-      "title": "Kura in Concierge India | Kura Journal"
+      "title": "What to order on your first visit | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/luxurious-by-mm-croissant-pairings",
-      "final_url": "https://www.kuracafe.in/blog/luxurious-by-mm-croissant-pairings",
+      "url": "/blog/service-is-not-hospitality",
+      "final_url": "/blog/service-is-not-hospitality",
       "status": 200,
-      "title": "Kura's croissant pairing in Luxurious by MM | Kura Journal"
+      "title": "The part of the visit nobody can audit | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/curly-tales-kura-october-2026",
-      "final_url": "https://www.kuracafe.in/blog/curly-tales-kura-october-2026",
+      "url": "/blog/one-size-fits-one",
+      "final_url": "/blog/one-size-fits-one",
       "status": 200,
-      "title": "Kura on Curly Tales' October list | Kura Journal"
+      "title": "Reading a table without a script | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/blended-stories-city-new-tables",
-      "final_url": "https://www.kuracafe.in/blog/blended-stories-city-new-tables",
+      "url": "/blog/the-last-five-percent",
+      "final_url": "/blog/the-last-five-percent",
       "status": 200,
-      "title": "Kura in The Blended Stories' new tables | Kura Journal"
+      "title": "The last five percent | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/et-hospitalityworld-kura",
-      "final_url": "https://www.kuracafe.in/blog/et-hospitalityworld-kura",
+      "url": "/blog/sourdough-under-everything",
+      "final_url": "/blog/sourdough-under-everything",
       "status": 200,
-      "title": "ETHospitalityWorld on Kura's Indiranagar opening | Kura Journal"
+      "title": "The loaf under everything | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/esquire-india-kura",
-      "final_url": "https://www.kuracafe.in/blog/esquire-india-kura",
+      "url": "/blog/the-pasta-programme",
+      "final_url": "/blog/the-pasta-programme",
       "status": 200,
-      "title": "Kura in Esquire India's September hotlist | Kura Journal"
+      "title": "Seven plates of pasta and one rule | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/vogue-india-kura",
-      "final_url": "https://www.kuracafe.in/blog/vogue-india-kura",
+      "url": "/blog/stay-long-enough",
+      "final_url": "/blog/stay-long-enough",
       "status": 200,
-      "title": "Kura in Vogue India's September edit | Kura Journal"
+      "title": "Stay long enough | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/curly-tales-kura",
-      "final_url": "https://www.kuracafe.in/blog/curly-tales-kura",
+      "url": "/blog/vegetarian-at-the-cafe",
+      "final_url": "/blog/vegetarian-at-the-cafe",
       "status": 200,
-      "title": "Kura on Curly Tales | Kura Journal"
+      "title": "Eating vegetarian here | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/hashtag-magazine-kura",
-      "final_url": "https://www.kuracafe.in/blog/hashtag-magazine-kura",
+      "url": "/blog/breakfast-through-dinner",
+      "final_url": "/blog/breakfast-through-dinner",
       "status": 200,
-      "title": "Kura in Hash#ag Magazine's September issue | Kura Journal"
+      "title": "Breakfast through dinner, one pass | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/hospitality-news-kura",
-      "final_url": "https://www.kuracafe.in/blog/hospitality-news-kura",
+      "url": "/blog/pairings-that-actually-work",
+      "final_url": "/blog/pairings-that-actually-work",
       "status": 200,
-      "title": "Hospitality News on Kura's first outlet | Kura Journal"
+      "title": "What to drink with what | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/restaurant-india-kura",
-      "final_url": "https://www.kuracafe.in/blog/restaurant-india-kura",
+      "url": "/blog/sold-until-gone",
+      "final_url": "/blog/sold-until-gone",
       "status": 200,
-      "title": "The first room, as Restaurant India saw it | Kura Journal"
+      "title": "Sold until gone | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/the-hindu-metroplus",
-      "final_url": "https://www.kuracafe.in/blog/the-hindu-metroplus",
+      "url": "/blog/working-from-the-cafe",
+      "final_url": "/blog/working-from-the-cafe",
       "status": 200,
-      "title": "What The Hindu noticed on Double Road | Kura Journal"
+      "title": "Working from CAF\u00c9, honestly | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/what-to-order-first-visit",
-      "final_url": "https://www.kuracafe.in/blog/what-to-order-first-visit",
+      "url": "/blog/designed-not-decorated",
+      "final_url": "/blog/designed-not-decorated",
       "status": 200,
-      "title": "What to order on your first visit | Kura Journal"
+      "title": "Designed, not decorated | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/service-is-not-hospitality",
-      "final_url": "https://www.kuracafe.in/blog/service-is-not-hospitality",
+      "url": "/blog/desserts-built-as-illusions",
+      "final_url": "/blog/desserts-built-as-illusions",
       "status": 200,
-      "title": "The part of the visit nobody can audit | Kura Journal"
+      "title": "Desserts built to fool you | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/one-size-fits-one",
-      "final_url": "https://www.kuracafe.in/blog/one-size-fits-one",
+      "url": "/blog/push-a-familiar-cup",
+      "final_url": "/blog/push-a-familiar-cup",
       "status": 200,
-      "title": "Reading a table without a script | Kura Journal"
+      "title": "Push a familiar cup somewhere unexpected | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/the-last-five-percent",
-      "final_url": "https://www.kuracafe.in/blog/the-last-five-percent",
+      "url": "/blog/milk-and-the-alternatives",
+      "final_url": "/blog/milk-and-the-alternatives",
       "status": 200,
-      "title": "The last five percent | Kura Journal"
+      "title": "Milk, and the alternatives | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/sourdough-under-everything",
-      "final_url": "https://www.kuracafe.in/blog/sourdough-under-everything",
+      "url": "/blog/coffee-omakase",
+      "final_url": "/blog/coffee-omakase",
       "status": 200,
-      "title": "The loaf under everything | Kura Journal"
+      "title": "A chef's counter, rebuilt around coffee | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/double-road-indiranagar",
-      "final_url": "https://www.kuracafe.in/blog/double-road-indiranagar",
+      "url": "/blog/lamination-at-three-in-the-morning",
+      "final_url": "/blog/lamination-at-three-in-the-morning",
       "status": 200,
-      "title": "Finding us in Indiranagar | Kura Journal"
+      "title": "Lamination starts at three in the morning | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/the-pasta-programme",
-      "final_url": "https://www.kuracafe.in/blog/the-pasta-programme",
+      "url": "/blog/matcha-and-chocolate",
+      "final_url": "/blog/matcha-and-chocolate",
       "status": 200,
-      "title": "Seven plates of pasta and one rule | Kura Journal"
+      "title": "The other half of the bar | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/stay-long-enough",
-      "final_url": "https://www.kuracafe.in/blog/stay-long-enough",
+      "url": "/blog/manual-brew-methods",
+      "final_url": "/blog/manual-brew-methods",
       "status": 200,
-      "title": "Stay long enough | Kura Journal"
+      "title": "Five ways to brew the same coffee | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/vegetarian-at-kura",
-      "final_url": "https://www.kuracafe.in/blog/vegetarian-at-kura",
+      "url": "/blog/from-the-hills-where-it-all-began",
+      "final_url": "/blog/from-the-hills-where-it-all-began",
       "status": 200,
-      "title": "Eating vegetarian here | Kura Journal"
+      "title": "From the hills where it all began | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/breakfast-through-dinner",
-      "final_url": "https://www.kuracafe.in/blog/breakfast-through-dinner",
+      "url": "/blog/how-to-order-specialty-coffee",
+      "final_url": "/blog/how-to-order-specialty-coffee",
       "status": 200,
-      "title": "Breakfast through dinner, one pass | Kura Journal"
+      "title": "How to order specialty coffee without feeling lost | Journal | CAF\u00c9"
     },
     {
-      "url": "https://www.kuracafe.in/blog/pairings-that-actually-work",
-      "final_url": "https://www.kuracafe.in/blog/pairings-that-actually-work",
+      "url": "/blog/the-plates-are-part-of-it",
+      "final_url": "/blog/the-plates-are-part-of-it",
       "status": 200,
-      "title": "What to drink with what | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/sold-until-gone",
-      "final_url": "https://www.kuracafe.in/blog/sold-until-gone",
-      "status": 200,
-      "title": "Sold until gone | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/working-from-kura",
-      "final_url": "https://www.kuracafe.in/blog/working-from-kura",
-      "status": 200,
-      "title": "Working from Kura, honestly | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/designed-not-decorated",
-      "final_url": "https://www.kuracafe.in/blog/designed-not-decorated",
-      "status": 200,
-      "title": "Designed, not decorated | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/desserts-built-as-illusions",
-      "final_url": "https://www.kuracafe.in/blog/desserts-built-as-illusions",
-      "status": 200,
-      "title": "Desserts built to fool you | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/push-a-familiar-cup",
-      "final_url": "https://www.kuracafe.in/blog/push-a-familiar-cup",
-      "status": 200,
-      "title": "Push a familiar cup somewhere unexpected | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/milk-and-the-alternatives",
-      "final_url": "https://www.kuracafe.in/blog/milk-and-the-alternatives",
-      "status": 200,
-      "title": "Milk, and the alternatives | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/coffee-omakase",
-      "final_url": "https://www.kuracafe.in/blog/coffee-omakase",
-      "status": 200,
-      "title": "A chef's counter, rebuilt around coffee | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/lamination-at-three-in-the-morning",
-      "final_url": "https://www.kuracafe.in/blog/lamination-at-three-in-the-morning",
-      "status": 200,
-      "title": "Lamination starts at three in the morning | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/matcha-and-chocolate",
-      "final_url": "https://www.kuracafe.in/blog/matcha-and-chocolate",
-      "status": 200,
-      "title": "The other half of the bar | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/two-years-before-the-first-guest",
-      "final_url": "https://www.kuracafe.in/blog/two-years-before-the-first-guest",
-      "status": 200,
-      "title": "Two years before the first guest | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/manual-brew-methods",
-      "final_url": "https://www.kuracafe.in/blog/manual-brew-methods",
-      "status": 200,
-      "title": "Five ways to brew the same coffee | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/from-the-hills-where-it-all-began",
-      "final_url": "https://www.kuracafe.in/blog/from-the-hills-where-it-all-began",
-      "status": 200,
-      "title": "From the hills where it all began | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/how-to-order-specialty-coffee",
-      "final_url": "https://www.kuracafe.in/blog/how-to-order-specialty-coffee",
-      "status": 200,
-      "title": "How to order specialty coffee without feeling lost | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/what-kura-means",
-      "final_url": "https://www.kuracafe.in/blog/what-kura-means",
-      "status": 200,
-      "title": "What we kept in the storehouse | Kura Journal"
-    },
-    {
-      "url": "https://www.kuracafe.in/blog/the-plates-are-part-of-it",
-      "final_url": "https://www.kuracafe.in/blog/the-plates-are-part-of-it",
-      "status": 200,
-      "title": "The plates are part of the cooking | Kura Journal"
+      "title": "The plates are part of the cooking | Journal | CAF\u00c9"
     }
   ],
-  "assets_fetched": 351,
-  "failures": [
-    {
-      "url": "https://www.kuracafe.in/frames/coffee_frame_103.webp",
-      "error": "APIRequestContext.get: Timeout 30000ms exceeded."
-    }
-  ],
+  "assets_fetched": 0,
+  "failures": [],
   "skipped": [],
   "external_hosts": [
     "ad.doubleclick.net",
@@ -302,7 +207,6 @@
     "maps.googleapis.com",
     "maps.gstatic.com",
     "places.googleapis.com",
-    "replit-cdn.com",
     "stats.g.doubleclick.net",
     "www.google.co.in",
     "www.google.com",
